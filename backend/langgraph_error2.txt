@@ -1,0 +1,98 @@
+﻿
+          Welcome to
+
+╦  ┌─┐┌┐┌┌─┐╔═╗┬─┐┌─┐┌─┐┬ ┬
+║  ├─┤││││ ┬║ ╦├┬┘├─┤├─┘├─┤
+╩═╝┴ ┴┘└┘└─┘╚═╝┴└─┴ ┴┴  ┴ ┴.js
+
+- 🚀 API: [36mhttp://localhost:2024[0m
+- 🎨 Studio UI: [36mhttps://smith.langchain.com/studio?baseUrl=http://localhost:2024[0m
+
+This in-memory server is designed for development and testing.
+For production use, please use LangSmith Deployment.
+
+
+node.exe : 
+At C:\Program Files\nodejs\npx.ps1:29 char:3
++   & $NODE_EXE $NPX_CLI_JS $args
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], R 
+   emoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+node:internal/modules/run_main:122
+    triggerUncaughtException(
+    ^
+Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath 
+'./v4' is not defined by "exports" in C:\Users\Ashley\Downlo
+ads\ai-pdf-chatbot-langchain-main\ai-pdf-chatbot-langchain-m
+ain\node_modules\zod\package.json imported from C:\Users\Ash
+ley\Downloads\ai-pdf-chatbot-langchain-main\ai-pdf-chatbot-l
+angchain-main\node_modules\@langchain\langgraph\dist\graph\g
+raph.js
+    at exportsNotFound 
+(node:internal/modules/esm/resolve:314:10)
+    at packageExportsResolve 
+(node:internal/modules/esm/resolve:661:9)
+    at packageResolve 
+(node:internal/modules/esm/resolve:774:12)
+    at moduleResolve 
+(node:internal/modules/esm/resolve:854:18)
+    at defaultResolve 
+(node:internal/modules/esm/resolve:984:11)
+    at nextResolve (node:internal/modules/esm/hooks:748:28)
+    at resolveBase (file:///C:/Users/Ashley/Downloads/ai-pdf
+-chatbot-langchain-main/ai-pdf-chatbot-langchain-main/node_m
+odules/tsx/dist/esm/index.mjs?1775447314142:2:3744)
+    at resolveDirectory (file:///C:/Users/Ashley/Downloads/a
+i-pdf-chatbot-langchain-main/ai-pdf-chatbot-langchain-main/n
+ode_modules/tsx/dist/esm/index.mjs?1775447314142:2:4243)
+    at resolveTsPaths (file:///C:/Users/Ashley/Downloads/ai-
+pdf-chatbot-langchain-main/ai-pdf-chatbot-langchain-main/nod
+e_modules/tsx/dist/esm/index.mjs?1775447314142:2:4984)
+    at resolve (file:///C:/Users/Ashley/Downloads/ai-pdf-cha
+tbot-langchain-main/ai-pdf-chatbot-langchain-main/node_modul
+es/tsx/dist/esm/index.mjs?1775447314142:2:5361) {
+  code: 'ERR_PACKAGE_PATH_NOT_EXPORTED'
+}
+
+Node.js v22.14.0
+9:21:27 am [tsx] Return key Rerunning...
+
+node:internal/modules/run_main:122
+    triggerUncaughtException(
+    ^
+Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath 
+'./v4' is not defined by "exports" in C:\Users\Ashley\Downlo
+ads\ai-pdf-chatbot-langchain-main\ai-pdf-chatbot-langchain-m
+ain\node_modules\zod\package.json imported from C:\Users\Ash
+ley\Downloads\ai-pdf-chatbot-langchain-main\ai-pdf-chatbot-l
+angchain-main\node_modules\@langchain\langgraph\dist\graph\g
+raph.js
+    at exportsNotFound 
+(node:internal/modules/esm/resolve:314:10)
+    at packageExportsResolve 
+(node:internal/modules/esm/resolve:661:9)
+    at packageResolve 
+(node:internal/modules/esm/resolve:774:12)
+    at moduleResolve 
+(node:internal/modules/esm/resolve:854:18)
+    at defaultResolve 
+(node:internal/modules/esm/resolve:984:11)
+    at nextResolve (node:internal/modules/esm/hooks:748:28)
+    at resolveBase (file:///C:/Users/Ashley/Downloads/ai-pdf
+-chatbot-langchain-main/ai-pdf-chatbot-langchain-main/node_m
+odules/tsx/dist/esm/index.mjs?1775447488163:2:3744)
+    at resolveDirectory (file:///C:/Users/Ashley/Downloads/a
+i-pdf-chatbot-langchain-main/ai-pdf-chatbot-langchain-main/n
+ode_modules/tsx/dist/esm/index.mjs?1775447488163:2:4243)
+    at resolveTsPaths (file:///C:/Users/Ashley/Downloads/ai-
+pdf-chatbot-langchain-main/ai-pdf-chatbot-langchain-main/nod
+e_modules/tsx/dist/esm/index.mjs?1775447488163:2:4984)
+    at resolve (file:///C:/Users/Ashley/Downloads/ai-pdf-cha
+tbot-langchain-main/ai-pdf-chatbot-langchain-main/node_modul
+es/tsx/dist/esm/index.mjs?1775447488163:2:5361) {
+  code: 'ERR_PACKAGE_PATH_NOT_EXPORTED'
+}
+
+Node.js v22.14.0
