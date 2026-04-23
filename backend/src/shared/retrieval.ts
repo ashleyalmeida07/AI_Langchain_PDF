@@ -1,5 +1,5 @@
 import { VectorStoreRetriever } from '@langchain/core/vectorstores';
-import { OpenAIEmbeddings } from '@langchain/openai';
+import { OllamaEmbeddings } from '@langchain/community/embeddings/ollama';
 import { SupabaseVectorStore } from '@langchain/community/vectorstores/supabase';
 import { createClient } from '@supabase/supabase-js';
 import { RunnableConfig } from '@langchain/core/runnables';
@@ -80,12 +80,10 @@ export async function makeSupabaseRetriever(
     );
   }
 
-  const embeddings = process.env.NVIDIA_API_KEY
-    ? new NvidiaNIMEmbeddings()
-    : new OpenAIEmbeddings({
-        model: 'text-embedding-3-small',
-        openAIApiKey: process.env.OPENAI_API_KEY,
-      });
+  const embeddings = new OllamaEmbeddings({
+    model: process.env.OLLAMA_EMBEDDING_MODEL || 'nomic-embed-text',
+    baseUrl: process.env.OLLAMA_BASE_URL || 'http://localhost:11434',
+  });
 
   const supabaseClient = createClient(
     process.env.SUPABASE_URL ?? '',

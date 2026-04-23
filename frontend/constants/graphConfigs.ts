@@ -4,7 +4,7 @@ type StreamConfigurables = AgentConfiguration;
 type IndexConfigurables = IndexConfiguration;
 
 export const retrievalAssistantStreamConfig: StreamConfigurables = {
-  queryModel: 'nvidia/meta/llama-3.1-8b-instruct',
+  queryModel: 'ollama/llama3:8b',
   retrieverProvider: 'supabase',
   k: 5,
 };
